@@ -1,6 +1,6 @@
 {
   "client_id": "https://cdn.jsdelivr.net/gh/bhzc7/holvi-mcp-meta@main/holvi-client-v2.json",
-  "client_name": "Lumo manual bridge",
+  "client_name": "MCP client",
   "redirect_uris": ["http://localhost:8943/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
